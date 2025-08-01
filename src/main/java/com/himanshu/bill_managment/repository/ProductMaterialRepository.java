@@ -1,0 +1,6 @@
+package com.himanshu.bill_managment.repository;
+
+import com.himanshu.bill_managment.entity.ProductMaterial;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface ProductMaterialRepository extends JpaRepository<ProductMaterial, Long> {}
